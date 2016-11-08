@@ -1,5 +1,10 @@
 Welcome to the gofsnet wiki!
 
+# Build gofsnet
+* Install golang
+* get the gopacket packet
+* install the libpcap dependency
+
 ## Linux
 ```shell
     # Get the gopacket package from GitHub
@@ -10,6 +15,9 @@ Welcome to the gofsnet wiki!
 
 ## Windows
 ### Install libpcap dependencies on Windows
+
+* Download [MinGW from sourceforge](https://sourceforge.net/projects/mingw/)
+* Install the MinGW with gendef extension.
 
 script
 ``` 
