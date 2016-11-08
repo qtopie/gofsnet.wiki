@@ -15,7 +15,8 @@ Welcome to the gofsnet wiki!
 
 ## Windows
 ### Install libpcap dependencies on Windows
-
+* Download and install [winpcap](https://www.winpcap.org/install/default.htm)
+* Download [winpcap Developer's Pack](https://www.winpcap.org/devel.htm) and extracted it to the root directory of disk c.
 * Download [MinGW from sourceforge](https://sourceforge.net/projects/mingw/)
 * Install the MinGW with gendef extension.
 
