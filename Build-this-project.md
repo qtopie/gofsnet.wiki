@@ -1,7 +1,7 @@
 Welcome to the gofsnet wiki!
 
 # Build gofsnet
-* Install [golang] and [git]
+* Install [golang](https://golang.org/doc/install) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * get the gopacket packet
 * install the libpcap dependency
 
