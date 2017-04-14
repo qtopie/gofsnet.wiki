@@ -1,7 +1,7 @@
 Welcome to the gofsnet wiki!
 
 # Build gofsnet
-* Install golang
+* Install [golang] and [git]
 * get the gopacket packet
 * install the libpcap dependency
 
@@ -19,6 +19,7 @@ Welcome to the gofsnet wiki!
 * Download [winpcap Developer's Pack](https://www.winpcap.org/devel.htm) and extracted it to the root directory of disk c.
 * Download [MinGW from sourceforge](https://sourceforge.net/projects/mingw/)
 * Install the MinGW with gendef extension.
+* Download [TDM-GCC from sourceforge](https://sourceforge.net/projects/tdm-gcc/) and install.
 
 script
 ``` 
@@ -28,7 +29,8 @@ click Installation --> apply
 
 # under wpdpack
 mkdir temp && cd temp
-set path=D:\SoftwareLibrary\TDM-GCC\x86_64-w64-mingw32\bin
+set path=[PATH-TO-TDM-GCC]\bin;%path%
+set path=[PATH-TO-MINGW]\bin;%path%
 
 # cp dll to temp dir
 copy C:\Windows\System32\wpcap.dll
