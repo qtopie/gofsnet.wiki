@@ -2,7 +2,7 @@ Welcome to the gofsnet wiki!
 
 # Build gofsnet
 * Install [golang](https://golang.org/doc/install) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* get the gopacket packet
+* get the gopacket packet (replace `eapol.go` with this [one](https://github.com/artificerpi/gopacket/blob/master/layers/eapol.go))
 * install the libpcap dependency
 
 ## Linux
