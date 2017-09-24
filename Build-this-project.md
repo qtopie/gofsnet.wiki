@@ -1,9 +1,10 @@
 Welcome to the gofsnet wiki!
 
-# Build gofsnet
+# Build gofsnet 
+**Steps**
 * Install [golang](https://golang.org/doc/install) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-* get the gopacket packet (replace `eapol.go` with this [one](https://github.com/artificerpi/gopacket/blob/master/layers/eapol.go))
-* install the libpcap dependency
+* Install the libpcap dependency
+* Build gofsnet with `go install` or simply `go build`
 
 ## Linux
 ```shell
@@ -13,15 +14,15 @@ Welcome to the gofsnet wiki!
     sudo apt-get install libpcap-dev
 ```
 
-## Windows
+## Windows (`gendef` and `ddltool` required)
 ### Install libpcap dependencies on Windows
 * Download and install [winpcap](https://www.winpcap.org/install/default.htm)
-* Download [winpcap Developer's Pack](https://www.winpcap.org/devel.htm) and extracted it to the root directory of disk c.
+* Download [**winpcap Developer's Pack**](https://www.winpcap.org/devel.htm) and extracted it to the root directory of disk c.
 * Download [MinGW from sourceforge](https://sourceforge.net/projects/mingw/)
-* Install the MinGW with gendef extension.
+* Install the MinGW with **gendef** extension.
 * Download [TDM-GCC from sourceforge](https://sourceforge.net/projects/tdm-gcc/) and install.
 
-script
+**Script to build `.a` library files**
 ``` 
 You should select all packages and install mingw32-gendef package.
 click Installation --> apply
