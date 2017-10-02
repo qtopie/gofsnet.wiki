@@ -50,4 +50,4 @@ copy *.a ..\Lib\x64\
 ## Build executable file
 Download source code and run `go build` in root directory to generate executable file.
 
-Or Simplely run `go get -u github.com/artificerpi/gofsnet`, it will generate the target file under `$GOPATH/bin` .
+Or Simplely run `go get -u -v github.com/artificerpi/gofsnet`, it will generate the target file under `$GOPATH/bin` .
