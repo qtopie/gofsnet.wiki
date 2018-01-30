@@ -47,7 +47,7 @@ dlltool --as-flags=--64 -m i386:x86-64 -k --output-lib libpacket.a --input-def p
 copy *.a ..\Lib\x64\
 ```
 
-## Build executable file
+## Build executable program
 Download source code and run `go build` in root directory to generate executable file.
 
 Or Simplely run `go get -u -v github.com/artificerpi/gofsnet`, it will generate the target file under `$GOPATH/bin` .
