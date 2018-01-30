@@ -6,7 +6,8 @@ Welcome to the gofsnet wiki!
 * Install the libpcap dependency
 * Build gofsnet with `go install` or simply `go build`
 
-## Linux
+## 1. Preparement
+### On Linux
 ```shell
     # Get the gopacket package from GitHub
     go get github.com/google/gopacket
@@ -14,7 +15,7 @@ Welcome to the gofsnet wiki!
     sudo apt-get install libpcap-dev
 ```
 
-## Windows (`gendef` and `ddltool` required)
+## On Windows (`gendef` and `ddltool` required)
 ### Install libpcap dependencies on Windows
 * Download and install [winpcap](https://www.winpcap.org/install/default.htm)
 * Download [**winpcap Developer's Pack**](https://www.winpcap.org/devel.htm) and extracted it to the root directory of disk c.
@@ -47,7 +48,7 @@ dlltool --as-flags=--64 -m i386:x86-64 -k --output-lib libpacket.a --input-def p
 copy *.a ..\Lib\x64\
 ```
 
-## Build executable program
+## 2. Build executable program
 Download source code and run `go build` in root directory to generate executable file.
 
-Or Simplely run `go get -u -v github.com/artificerpi/gofsnet`, it will generate the target file under `$GOPATH/bin` .
+Or just run `go get -u -v github.com/artificerpi/gofsnet`, it will generate the target file under `$GOPATH/bin` .
